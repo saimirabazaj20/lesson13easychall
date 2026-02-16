@@ -1,0 +1,17 @@
+ul{
+    list-style-type: square;
+    padding: 15px;
+    border: 2px solid blue;
+    font-size: 30px;
+    margin-left: 30px;
+    background-color: darkcyan;
+}
+
+ol{
+    list-style-type: disc;
+    padding: 10px;
+    border: 4px solid orangered;
+    font-size: 25px;
+    margin-left: 30px;
+    background-color: aquamarine;
+}
